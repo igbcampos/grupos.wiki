@@ -1,3 +1,5 @@
+### Após uma breve reunião com o professor Ricardo, foram levantados os seguintes pontos envolvendo o site:
+
 As seções "Soluções para a Universidade" e "Soluções para a Comunidade" do site https://lasco.ufpi.br/ não serão utilizadas no site;
 
 Utilizar o termo “Pesquisadores” para a seção que diz respeito aos integrantes do grupo;
